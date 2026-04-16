@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sami Ullah // Backend Developer &amp; Graphic Designer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#79f7ea",
+                    "on-tertiary": "#003733",
+                    "tertiary-container": "#00857c",
+                    "error": "#ffb4ab",
+                    "surface-container-low": "#131b2e",
+                    "secondary-fixed-dim": "#b5c8df",
+                    "on-secondary-container": "#a4b7cd",
+                    "on-secondary-fixed-variant": "#36485b",
+                    "surface-variant": "#2d3449",
+                    "outline": "#8a919d",
+                    "on-error": "#690005",
+                    "surface-container-high": "#222a3d",
+                    "inverse-on-surface": "#283044",
+                    "surface-container-highest": "#2d3449",
+                    "on-primary-fixed-variant": "#004f58",
+                    "primary-container": "#008392",
+                    "on-tertiary-fixed": "#00201d",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed": "#d1e4fb",
+                    "on-tertiary-container": "#ffffff",
+                    "on-primary-container": "#ffffff",
+                    "inverse-primary": "#006875",
+                    "outline-variant": "#404751",
+                    "primary-fixed": "#9cf0ff",
+                    "on-surface-variant": "#c0c7d3",
+                    "inverse-surface": "#dae2fd",
+                    "surface-container": "#171f33",
+                    "surface-dim": "#0b1326",
+                    "background": "#0b1326",
+                    "secondary-container": "#36485b",
+                    "tertiary": "#5adace",
+                    "on-surface": "#dae2fd",
+                    "surface-bright": "#31394d",
+                    "primary-fixed-dim": "#00daf3",
+                    "secondary": "#b5c8df",
+                    "on-primary-fixed": "#001f24",
+                    "surface-tint": "#00daf3",
+                    "on-background": "#dae2fd",
+                    "primary": "#00daf3",
+                    "surface": "#0b1326",
+                    "on-secondary": "#203243",
+                    "on-secondary-fixed": "#091d2e",
+                    "surface-container-lowest": "#060e20",
+                    "on-tertiary-fixed-variant": "#00504a",
+                    "on-primary": "#00363d",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#5adace"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(23, 31, 51, 0.7);
+            backdrop-filter: blur(24px);
+        }
+        .text-glow-primary {
+            text-shadow: 0 0 10px rgba(0, 218, 243, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<!-- Top Navigation Anchor -->
+<nav class="fixed top-0 w-full z-50 bg-[#0b1326]/70 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-cyan-400 font-space-grotesk tracking-tight">SamiUllah.dev</div>
+<div class="hidden md:flex items-center gap-8 font-inter text-sm uppercase tracking-widest">
+<a class="text-slate-400 hover:text-cyan-300 transition-colors" href="#architecture">Architecture</a>
+<a class="text-slate-400 hover:text-cyan-300 transition-colors" href="#projects">Projects</a>
+<a class="text-slate-400 hover:text-cyan-300 transition-colors" href="#experience">Experience</a>
+<a class="text-slate-400 hover:text-cyan-300 transition-colors" href="#stack">Stack</a>
+<a class="text-slate-400 hover:text-cyan-300 transition-colors" href="#contact">Contact</a>
+<div class="flex items-center gap-2">
+<a class="px-4 py-2 bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold rounded-lg scale-95 active:opacity-80 transition-all duration-300 text-xs flex items-center gap-1" href="cv.pdf">
+<span class="material-symbols-outlined text-sm">visibility</span> View CV
+  </a>
+<a class="px-4 py-2 border border-primary/30 text-primary font-bold rounded-lg scale-95 active:opacity-80 transition-all duration-300 text-xs flex items-center gap-1 hover:bg-primary/10" href="cv.pdf">
+<span class="material-symbols-outlined text-sm">download</span> Download
+  </a>
+</div>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section: The Architect's Workspace -->
+<section class="relative min-h-screen flex items-center pt-20 px-8 max-w-7xl mx-auto overflow-hidden" id="architecture">
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute top-1/2 -left-24 w-64 h-64 bg-tertiary/10 rounded-full blur-[100px]"></div>
+<div class="grid lg:grid-cols-12 gap-12 items-center z-10">
+<div class="lg:col-span-7">
+<span class="text-primary font-headline font-bold tracking-[0.2em] text-sm mb-6 block uppercase">01 // System Architecture</span>
+<h1 class="text-6xl md:text-8xl font-bold tracking-tighter text-on-surface leading-[0.9] mb-8">
+                Sami Ullah <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-tertiary">Backend Developer</span>
+</h1>
+<p class="text-on-surface-variant text-xl max-w-xl mb-10 leading-relaxed">
+                Building robust Spring Boot applications with a designer's eye for detail. I bridge the gap between heavy-duty engineering and pixel-perfect aesthetics.
+            </p>
+<div class="flex flex-wrap gap-4">
+<a class="px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold rounded-md flex items-center gap-2 group hover:shadow-[0_0_30px_rgba(0,218,243,0.3)] transition-all" href="#projects">
+                    View Projects
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a><a class="px-8 py-4 border border-primary/30 text-primary font-bold rounded-md flex items-center gap-2 hover:bg-primary/10 transition-all" href="cv.pdf">
+  Download CV
+  <span class="material-symbols-outlined">download</span>
+</a>
+<a class="px-8 py-4 border border-outline-variant/30 text-primary font-bold rounded-md hover:bg-surface-container transition-colors" href="#contact">
+                    Contact Architect
+                </a>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="relative bg-surface-container-low p-2 rounded-xl rotate-3 hover:rotate-0 transition-transform duration-500 shadow-2xl border border-outline-variant/10">
+<img alt="Backend Development" class="rounded-lg" data-alt="Close-up of a high-end mechanical keyboard with cyan lighting and a screen showing lines of clean Java code in a dark IDE" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0noUMqM8uV6YRjkACQN-idB1ILXiyF5XPTgDmGZ826m-xg5_1S0KExWAxj8HQ60wwCUHsP1vI0D2jXg-LFg2xpbFx-8Rq1o7winV9LUJzYQAI_vBMvPURHp-9p1CsVgfC75yzjgNoqU_BHHX3hLbSwkD_TQsLeuc8eJpXO4FCgiCfAbtiYPovlzZ8cJtqVTf73EM6bXl-jMdxebunJaXWhw4RHMUbHWBbG1lR2j9wxTpK3Y6eoqK84axgIpOo_wSSp8LoVxKV2w"/>
+<div class="absolute -bottom-6 -left-6 glass-panel p-4 rounded-lg border border-outline-variant/20 max-w-[200px]">
+<p class="text-[10px] font-mono text-tertiary mb-1">RUNNING // VERSION 2.0.4</p>
+<p class="text-sm font-bold">Spring Boot 3.x Performance Optimization</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section: The Foundation -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row gap-16 items-start">
+<div class="md:w-1/3">
+<span class="text-primary font-headline font-bold tracking-[0.2em] text-sm mb-4 block uppercase">02 // The Foundation</span>
+<h2 class="text-4xl font-bold mb-6">Bridging the Technical-Visual Divide</h2>
+<div class="w-12 h-1 bg-primary mb-8"></div>
+</div>
+<div class="md:w-2/3">
+<p class="text-xl text-on-surface-variant leading-relaxed mb-6">
+                    Currently in my <span class="text-primary font-bold">final semester of BS Computer Science</span>, I’ve dedicated my academic and personal journey to mastering the art of backend stability while maintaining a flair for visual communication.
+                </p>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+                    My approach is defined by the same principles that govern a robust microservice architecture: modularity, scalability, and clarity. Whether I'm designing a MySQL schema or a branding identity, the goal is always performance and elegance.
+                </p>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+<div class="p-6 bg-surface-container rounded-xl border border-outline-variant/5">
+<span class="material-symbols-outlined text-primary mb-4" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<h4 class="font-bold mb-2">Architect</h4>
+<p class="text-xs text-on-surface-variant">Focusing on Java, Spring, and API design.</p>
+</div>
+<div class="p-6 bg-surface-container rounded-xl border border-outline-variant/5">
+<span class="material-symbols-outlined text-tertiary mb-4" style="font-variation-settings: 'FILL' 1;">palette</span>
+<h4 class="font-bold mb-2">Designer</h4>
+<p class="text-xs text-on-surface-variant">Graphic design with a focus on UI/UX principles.</p>
+</div>
+<div class="p-6 bg-surface-container rounded-xl border border-outline-variant/5">
+<span class="material-symbols-outlined text-primary-container mb-4" style="font-variation-settings: 'FILL' 1;">cloud</span>
+<h4 class="font-bold mb-2">DevOps</h4>
+<p class="text-xs text-on-surface-variant">Dockerizing applications for seamless deployment.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Tech Stack: The Engine Room -->
+<section class="py-24 max-w-7xl mx-auto px-8" id="stack">
+<div class="text-center mb-16">
+<span class="text-primary font-headline font-bold tracking-[0.2em] text-sm mb-4 block uppercase">03 // The Engine Room</span>
+<h2 class="text-5xl font-bold">Technical Proficiency</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-16">
+<div class="space-y-8">
+<h3 class="text-2xl font-bold flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">layers</span> Backend Engineering
+            </h3>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-on-surface">Java / Spring Boot</span>
+<span class="text-primary">95%</span>
+</div>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 95%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-on-surface">MySQL / Relational DBs</span>
+<span class="text-primary">85%</span>
+</div>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 85%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-on-surface">Docker / Containerization</span>
+<span class="text-primary">75%</span>
+</div>
+<div class="h-1 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 75%"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-8">
+<h3 class="text-2xl font-bold flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary">brush</span> Creative Tools
+            </h3>
+<div class="flex flex-wrap gap-4">
+<span class="px-6 py-3 bg-secondary-container text-on-secondary-container rounded-full font-bold border border-outline-variant/20">Graphic Design</span>
+<span class="px-6 py-3 bg-secondary-container text-on-secondary-container rounded-full font-bold border border-outline-variant/20">Canva Master</span>
+<span class="px-6 py-3 bg-secondary-container text-on-secondary-container rounded-full font-bold border border-outline-variant/20">MS Office</span>
+<span class="px-6 py-3 bg-secondary-container text-on-secondary-container rounded-full font-bold border border-outline-variant/20">Git &amp; GitHub</span>
+<span class="px-6 py-3 bg-secondary-container text-on-secondary-container rounded-full font-bold border border-outline-variant/20">System Design</span>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/10 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-2 opacity-5 text-on-surface group-hover:opacity-10 transition-opacity">
+<span class="text-6xl font-mono">CODE</span>
+</div>
+<h4 class="text-tertiary font-bold mb-4">Architectural Philosophy</h4>
+<p class="text-on-surface-variant text-sm italic">
+                    "I believe that clean code and clean design are the same discipline. Both require removing the unnecessary until only the essential structure remains."
+                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section: Bento Grid -->
+<section class="py-24 bg-surface-container-low" id="projects">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-4">
+<div>
+<span class="text-primary font-headline font-bold tracking-[0.2em] text-sm mb-4 block uppercase">04 // Featured Deployments</span>
+<h2 class="text-5xl font-bold">Project Catalog</h2>
+</div>
+<a class="text-primary flex items-center gap-2 hover:underline group font-bold" href="https://github.com/SamiSpringBoot">
+                Explore Github Repository <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">north_east</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Project 1: Blockchain Voting (Featured Large) -->
+<div class="md:col-span-8 group relative bg-surface-container rounded-2xl overflow-hidden border border-outline-variant/10">
+<div class="aspect-[16/9] w-full overflow-hidden">
+<img alt="Online Voting System with Blockchain" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Abstract digital representation of a secure blockchain network with glowing nodes and voting ballots" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKSNMJMvqwqWPPxc7OWx7xgAUHqqOaFV9qtr1uu4_3xJZCI37IBxGin01sxGi2oLOkcv6hJ94UOAH37DhWu62VOe487K2kYNg7yaD06hVKcFts34xkauBRj4b5haE5pBHNHzBr1EGXTtTT55uWJeiEi6hPstXnSmkEsEiTEsAgqjtLTBRkPvWaf3f7zx7-GS7z3oA24MpLiUjGK9jXppaaE-0679TIhH8KJrAiqoa7DRjJ2TSQdKAEY3ImHPOOkMp22V2h3xH5TA"/>
+</div>
+<div class="p-8 bg-surface-container/95 backdrop-blur absolute bottom-0 left-0 right-0 border-t border-outline-variant/10">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-[10px] text-primary font-mono uppercase tracking-widest mb-1 block">Final Year Project // 01</span>
+<h3 class="text-2xl font-bold mb-2">Online Voting System with Blockchain</h3>
+<p class="text-on-surface-variant text-sm max-w-xl">A secure, decentralized voting platform leveraging blockchain technology to ensure immutability and transparent election results.</p>
+</div>
+<span class="material-symbols-outlined text-4xl text-primary">verified_user</span>
+</div>
+</div>
+</div>
+<!-- Project 2: Electric Store Management -->
+<div class="md:col-span-4 bg-surface-container rounded-2xl p-8 flex flex-col justify-between border border-outline-variant/10 hover:border-primary/50 transition-colors">
+<div>
+<div class="w-12 h-12 bg-primary/10 text-primary flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<span class="text-[10px] text-primary font-mono uppercase tracking-widest mb-1 block">Enterprise Tool // 02</span>
+<h3 class="text-xl font-bold mb-4">Electric Store Management Software</h3>
+<p class="text-on-surface-variant text-sm mb-6">Comprehensive inventory and sales tracking system tailored for retail electronic hardware operations.</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-1 bg-surface-container-highest rounded border border-outline-variant/10">Inventory</span>
+<span class="text-[10px] px-2 py-1 bg-surface-container-highest rounded border border-outline-variant/10">POS</span>
+</div>
+</div>
+<!-- Project 3: Lab Management System -->
+<div class="md:col-span-4 bg-surface-container rounded-2xl p-8 flex flex-col justify-between border border-outline-variant/10 hover:border-primary/50 transition-colors">
+<div>
+<div class="w-12 h-12 bg-tertiary/10 text-tertiary flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined">biotech</span>
+</div>
+<span class="text-[10px] text-tertiary font-mono uppercase tracking-widest mb-1 block">Medical Suite // 03</span>
+<h3 class="text-xl font-bold mb-4">Lab Management System</h3>
+<p class="text-on-surface-variant text-sm mb-6">Streamlined workflow for laboratory operations, including patient tracking and automated report generation.</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-1 bg-surface-container-highest rounded border border-outline-variant/10">Healthcare</span>
+<span class="text-[10px] px-2 py-1 bg-surface-container-highest rounded border border-outline-variant/10">Workflow</span>
+</div>
+</div>
+<!-- Project 4: Printing Press Store -->
+<div class="md:col-span-4 bg-surface-container rounded-2xl p-8 flex flex-col justify-between border border-outline-variant/10 hover:border-primary/50 transition-colors">
+<div>
+<div class="w-12 h-12 bg-secondary/10 text-secondary flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined">print</span>
+</div>
+<span class="text-[10px] text-secondary font-mono uppercase tracking-widest mb-1 block">Web Platform // 04</span>
+<h3 class="text-xl font-bold mb-4">Printing Press Store Website</h3>
+<p class="text-on-surface-variant text-sm mb-6">Online storefront and order management platform for custom printing services and material orders.</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-1 bg-surface-container-highest rounded border border-outline-variant/10">E-Commerce</span>
+<span class="text-[10px] px-2 py-1 bg-surface-container-highest rounded border border-outline-variant/10">Orders</span>
+</div>
+</div>
+<!-- Project 5: Shop Management System (Java Desktop) -->
+<div class="md:col-span-4 bg-surface-container rounded-2xl p-8 flex flex-col justify-between border border-outline-variant/10 hover:border-primary/50 transition-colors">
+<div>
+<div class="w-12 h-12 bg-primary-container/20 text-primary-fixed flex items-center justify-center rounded-lg mb-6">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<span class="text-[10px] text-primary font-mono uppercase tracking-widest mb-1 block">Desktop App // 05</span>
+<h3 class="text-xl font-bold mb-4">Shop Management System</h3>
+<p class="text-on-surface-variant text-sm mb-6">Robust Java-based desktop application for retail operations developed during 5th Semester academic cycle.</p>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-1 bg-surface-container-highest rounded border border-outline-variant/10">Java Swing</span>
+<span class="text-[10px] px-2 py-1 bg-surface-container-highest rounded border border-outline-variant/10">MySQL</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section: Terminal Style -->
+<section class="py-24 max-w-7xl mx-auto px-8" id="contact">
+<div class="grid lg:grid-cols-2 gap-16">
+<div>
+<span class="text-primary font-headline font-bold tracking-[0.2em] text-sm mb-4 block uppercase">05 // Transmission</span>
+<h2 class="text-5xl font-bold mb-8">Let's Build the Future</h2>
+<p class="text-on-surface-variant text-lg mb-12">
+                I am currently open to freelance backend opportunities and full-time Junior Java Developer roles. Let’s connect and talk architecture.
+            </p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Email</p>
+<p class="font-bold">shahsami@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">distance</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">Location</p>
+<p class="font-bold">Global / Remote</p>
+</div>
+</div>
+</div>
+<div class="mt-12 flex gap-4">
+<a class="w-10 h-10 border border-outline-variant/30 rounded-lg flex items-center justify-center hover:bg-primary/10 hover:border-primary transition-colors" href="https://www.linkedin.com/in/sami-ullah-228ba33a6/">
+<img alt="LinkedIn" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs0O5ZxM6DKGfv0eo9PZGQDqEGRBgX1W6-bNjm5ATQgPBT-XKAsXK55gmJoBpkTKh050HYBlpjkQ9kcWFmlN1BWJYii_p1vr5Jb3RUlDd0xFjKhIy3Q6lbFYGDRdf0TkY5H-hs4bR900cJt4x_DZV_3oIeMfv0olOdqOx8V0nRczGvyehen6YMNG7FSHXznp0ref2N_ooEkl0jgfuKQbNMmEPBMid58a5laYLb3wyvFfn4r4jx5Ch_2KgdfGaOJzWQf9t73IOicw"/>
+</a>
+<a class="w-10 h-10 border border-outline-variant/30 rounded-lg flex items-center justify-center hover:bg-primary/10 hover:border-primary transition-colors" href="https://github.com/SamiSpringBoot">
+<img alt="GitHub" class="w-5 h-5" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7PbPBeOuaZOVe3q4qtIfDHIRjssInOS2bkzBoTup0VH3tvkLLtDCtgrTK5EkB-Bu8tq87chzKk81gaUm2hJ1uSvzSi7auAuErW4QMQTk9zrB8sj_nTxjUVhiUfMJtKq-dhcNamnxU-0iR-6TWNTvgJEtPauGWXhtxQQVtPPxkmV52rpcZJbmOe91KieLYqghFZeztV3yBenBqi1-xq8HFF9MeWAP4hv3GXAjsLfO9htKYlWxPt3mMHEgCjRW-LqvreLaf3rKsZQ"/>
+</a>
+</div>
+</div>
+<div class="bg-surface-container p-8 md:p-12 rounded-2xl border border-outline-variant/10 shadow-2xl relative">
+<div class="absolute top-0 right-12 translate-y-[-50%] px-4 py-2 bg-primary text-on-primary font-bold text-xs rounded-md shadow-[0_0_20px_rgba(0,218,243,0.3)]">NEW MESSAGE</div>
+<form action="#" class="space-y-6">
+<div>
+<label class="block text-xs font-bold text-primary mb-2 uppercase tracking-widest">Name</label>
+<input class="w-full bg-surface-container-highest border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-colors p-4 text-on-surface placeholder:text-on-surface-variant/30" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-primary mb-2 uppercase tracking-widest">Email</label>
+<input class="w-full bg-surface-container-highest border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-colors p-4 text-on-surface placeholder:text-on-surface-variant/30" placeholder="john@example.com" type="email"/>
+</div>
+<div>
+<label class="block text-xs font-bold text-primary mb-2 uppercase tracking-widest">Requirement</label>
+<textarea class="w-full bg-surface-container-highest border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-colors p-4 text-on-surface placeholder:text-on-surface-variant/30" placeholder="Brief project description..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold rounded-lg flex items-center justify-center gap-2 group shadow-lg hover:shadow-primary/20 transition-all" type="submit">
+                    Initialize Protocol
+                    <span class="material-symbols-outlined group-hover:rotate-45 transition-transform">send</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Anchor -->
+<footer class="bg-[#0b1326] w-full py-12 border-t border-slate-800/50">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 gap-6 max-w-7xl mx-auto">
+<div class="font-inter text-sm uppercase tracking-widest text-slate-500">
+            © 2024 Sami Ullah // Built with Spring Boot Architecture Mindset
+        </div>
+<div class="flex gap-8">
+<a class="font-inter text-sm uppercase tracking-widest text-slate-500 hover:text-cyan-400 transition-colors opacity-80 hover:opacity-100" href="https://github.com/SamiSpringBoot">GitHub</a>
+<a class="font-inter text-sm uppercase tracking-widest text-slate-500 hover:text-cyan-400 transition-colors opacity-80 hover:opacity-100" href="https://www.linkedin.com/in/sami-ullah-228ba33a6/">LinkedIn</a>
+<a class="font-inter text-sm uppercase tracking-widest text-slate-500 hover:text-cyan-400 transition-colors opacity-80 hover:opacity-100" href="https://docs.spring.io/spring-boot/docs/current/reference/html/">Documentation</a>
+</div>
+</div>
+</footer>
+</body></html>
